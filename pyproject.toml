@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-handoff-bundle"
+version = "0.1.0"
+description = "Capture staged and unstaged work in one ZIP and restore it into a fresh Git checkout."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/tomamateimihaii/git-handoff-bundle"
+
+[project.scripts]
+git-handoff-bundle = "git_handoff_bundle.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
